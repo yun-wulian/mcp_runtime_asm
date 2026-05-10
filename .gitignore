@@ -1,0 +1,20 @@
+# Build outputs
+build/
+
+# Local third-party binary installs
+# Capstone is installed separately and selected through CAPSTONE_DIR.
+tools/capstone/
+
+# Local scratch files
+helper_error.txt
+tmp_request.txt
+
+# Visual Studio / CMake user-local files
+*.user
+*.suo
+.vs/
+CMakeUserPresets.json
+
+# Logs and temporary files
+*.log
+*.tmp
